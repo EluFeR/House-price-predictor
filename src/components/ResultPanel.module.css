@@ -1,0 +1,89 @@
+.panel { display: flex; flex-direction: column; gap: 16px; }
+
+/* Price card */
+.priceCard {
+  background: linear-gradient(135deg, rgba(91,127,255,0.18) 0%, rgba(56,217,169,0.08) 100%);
+  border: 1px solid rgba(91,127,255,0.35);
+  border-radius: var(--radius);
+  padding: 28px;
+  text-align: center;
+}
+.priceLabel {
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  color: var(--accent);
+  margin-bottom: 8px;
+}
+.price {
+  font-size: clamp(32px, 5vw, 46px);
+  font-weight: 800;
+  letter-spacing: -1.5px;
+  color: var(--text);
+  margin-bottom: 12px;
+}
+.priceMeta { display: flex; gap: 8px; justify-content: center; flex-wrap: wrap; }
+.metaTag {
+  font-size: 12px;
+  font-weight: 600;
+  background: rgba(255,255,255,0.06);
+  border: 1px solid var(--border);
+  padding: 3px 10px;
+  border-radius: 20px;
+  color: var(--text-muted);
+}
+
+/* Stats row */
+.statsRow { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+.statBox {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 12px 14px;
+}
+.statLabel { font-size: 11px; color: var(--text-dim); margin-bottom: 4px; text-transform: uppercase; letter-spacing: 0.5px; }
+.statValue { font-size: 13px; font-weight: 700; color: var(--text); }
+.statAccent { color: var(--accent2); }
+
+/* Chart card */
+.chartCard {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 20px 20px 12px;
+}
+.chartTitle { font-size: 14px; font-weight: 700; margin-bottom: 2px; }
+.chartSub { font-size: 12px; color: var(--text-muted); margin-bottom: 16px; }
+
+/* Table card */
+.tableCard {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 20px;
+  overflow-x: auto;
+}
+.tableTitle { font-size: 14px; font-weight: 700; margin-bottom: 14px; }
+.table { width: 100%; border-collapse: collapse; font-size: 13px; }
+.table th {
+  text-align: left;
+  padding: 8px 10px;
+  color: var(--text-dim);
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  border-bottom: 1px solid var(--border);
+}
+.table td {
+  padding: 9px 10px;
+  border-bottom: 1px solid rgba(42,48,69,0.5);
+  color: var(--text-muted);
+}
+.table tr:last-child td { border-bottom: none; }
+.table tr:hover td { background: rgba(255,255,255,0.02); }
+
+.mono { font-family: 'Courier New', monospace; font-size: 12px; }
+.pos { color: var(--accent) !important; }
+.neg { color: var(--accent3) !important; }

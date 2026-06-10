@@ -1,0 +1,123 @@
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 28px;
+}
+
+.cardHeader { margin-bottom: 24px; }
+.cardTitle {
+  font-size: 17px;
+  font-weight: 700;
+  letter-spacing: -0.3px;
+  margin-bottom: 4px;
+}
+.cardSub { font-size: 13px; color: var(--text-muted); }
+
+.fields { display: flex; flex-direction: column; gap: 20px; }
+
+.field { display: flex; flex-direction: column; gap: 8px; }
+
+.fieldHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+}
+.fieldLabel { font-size: 13px; font-weight: 500; color: var(--text-muted); }
+.fieldValue { font-size: 15px; font-weight: 700; }
+.unit { font-size: 11px; font-weight: 400; color: var(--text-muted); }
+
+.color_accent  { color: var(--accent); }
+.color_accent2 { color: var(--accent2); }
+.color_accent3 { color: var(--accent3); }
+
+/* Slider */
+.sliderTrack {
+  position: relative;
+  height: 6px;
+  background: var(--surface2);
+  border-radius: 4px;
+  margin: 2px 0;
+}
+.sliderFill {
+  position: absolute;
+  left: 0; top: 0;
+  height: 100%;
+  border-radius: 4px;
+  pointer-events: none;
+  transition: width 0.1s;
+}
+.fill_accent  { background: var(--accent); }
+.fill_accent2 { background: var(--accent2); }
+.fill_accent3 { background: var(--accent3); }
+
+.slider {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  opacity: 0;
+  cursor: pointer;
+  height: 100%;
+  margin: 0;
+  -webkit-appearance: none;
+}
+.sliderLabels {
+  display: flex;
+  justify-content: space-between;
+  font-size: 11px;
+  color: var(--text-dim);
+}
+
+/* Garage buttons */
+.garageButtons { display: flex; gap: 8px; }
+.garageBtn {
+  flex: 1;
+  padding: 8px 12px;
+  background: var(--surface2);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  color: var(--text-muted);
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+.garageBtn:hover { border-color: var(--accent); color: var(--text); }
+.garageBtnActive {
+  background: rgba(91,127,255,0.15);
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+/* Predict button */
+.predictBtn {
+  margin-top: 28px;
+  width: 100%;
+  padding: 14px;
+  background: var(--accent);
+  color: #fff;
+  font-size: 15px;
+  font-weight: 700;
+  border: none;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  transition: opacity 0.15s, transform 0.1s;
+  letter-spacing: -0.2px;
+}
+.predictBtn:hover { opacity: 0.9; transform: translateY(-1px); }
+.predictBtn:active { transform: translateY(0); }
+.predictBtnLoading { opacity: 0.7; cursor: not-allowed; }
+
+.spinner {
+  width: 16px; height: 16px;
+  border: 2px solid rgba(255,255,255,0.3);
+  border-top-color: #fff;
+  border-radius: 50%;
+  animation: spin 0.6s linear infinite;
+  display: inline-block;
+}
+@keyframes spin { to { transform: rotate(360deg); } }

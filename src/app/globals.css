@@ -1,0 +1,31 @@
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --bg: #0d0f14;
+  --surface: #161a23;
+  --surface2: #1e2433;
+  --border: #2a3045;
+  --accent: #5b7fff;
+  --accent2: #38d9a9;
+  --accent3: #ff6b6b;
+  --text: #e8ecf4;
+  --text-muted: #7a8499;
+  --text-dim: #4a5269;
+  --font-display: 'Inter', system-ui, sans-serif;
+  --radius: 12px;
+  --radius-sm: 8px;
+  --shadow: 0 4px 24px rgba(0,0,0,0.4);
+}
+
+html, body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-display);
+  font-size: 15px;
+  line-height: 1.6;
+  min-height: 100vh;
+}
+
+::selection { background: rgba(91,127,255,0.3); }
+
+a { color: var(--accent); text-decoration: none; }

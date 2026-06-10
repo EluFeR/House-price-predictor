@@ -1,0 +1,65 @@
+.panel {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 32px 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.iconWrap { display: flex; }
+.icon { font-size: 36px; line-height: 1; }
+
+.title {
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: -0.3px;
+}
+
+.desc { font-size: 14px; color: var(--text-muted); line-height: 1.6; }
+.desc strong { color: var(--text); }
+
+.steps { display: flex; flex-direction: column; gap: 14px; }
+.step { display: flex; gap: 14px; align-items: flex-start; }
+
+.stepNum {
+  min-width: 26px;
+  height: 26px;
+  background: rgba(91,127,255,0.15);
+  border: 1px solid rgba(91,127,255,0.3);
+  color: var(--accent);
+  font-size: 12px;
+  font-weight: 700;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 2px;
+}
+.stepTitle { font-size: 13px; font-weight: 700; margin-bottom: 2px; }
+.stepDesc { font-size: 12px; color: var(--text-muted); line-height: 1.5; }
+
+.formula {
+  background: var(--surface2);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 14px 16px;
+  text-align: center;
+}
+.formulaLabel { font-size: 11px; text-transform: uppercase; letter-spacing: 1px; color: var(--text-dim); margin-bottom: 6px; }
+.formulaText {
+  font-size: 18px;
+  font-family: 'Courier New', monospace;
+  color: var(--accent2);
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.hint {
+  font-size: 13px;
+  color: var(--text-dim);
+  text-align: center;
+  padding-top: 4px;
+}
+.hint strong { color: var(--accent); }
